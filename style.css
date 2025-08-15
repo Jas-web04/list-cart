@@ -1,0 +1,34 @@
+.beat{
+    display: flex;
+    gap: 30px;
+}
+body{
+    background-color: beige;
+}
+.high{
+    display: flex;
+    gap: 30px;
+}
+.percs{
+    display: flex;
+    gap: 30px;
+}
+a{
+    color: red;
+}
+
+/* media query */
+
+@media only screen and (max-width:850px){
+    .beat{
+        flex-direction: column;
+        
+    }
+    .high{
+        flex-direction: column;
+    }
+    .percs{
+        flex-direction: column;
+    }
+    
+}
